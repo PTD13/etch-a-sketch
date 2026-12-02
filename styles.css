@@ -9,7 +9,7 @@ body {
     min-height: 100vh;
     background-color: #1e2939;
     justify-content: center;
-    gap: 24px;
+    gap: 60px;
 }
 
 .container {
