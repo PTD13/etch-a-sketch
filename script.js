@@ -13,12 +13,19 @@ function createGrid(size) {
         div.classList.add("cell");
         container.appendChild(div);
         div.addEventListener("mouseenter", () => {
-            div.style.backgroundColor = "blue";
+            const red = randomByte();
+            const green = randomByte();
+            const blue = randomByte();
+            div.style.backgroundColor = `rgb(${red} ${green} ${blue})`;
         });
     }
 }
 
 createGrid(16);
+
+function randomByte() {
+    return Math.floor(Math.random() * 256);
+}
 
 resize.addEventListener("click", () => {
     const size = Number(prompt("How many squares per side? (range 1 to 100)"));
